@@ -1,0 +1,8 @@
+apiVersion: demo.hub.upbound.io/v1alpha1
+kind: WebApp
+metadata:
+  name: checkout
+  namespace: demo
+spec:
+  greeting: hello from git
+  tier: standard
