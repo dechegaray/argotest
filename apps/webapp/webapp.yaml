@@ -5,4 +5,4 @@ metadata:
   namespace: demo
 spec:
   greeting: hello from git
-  tier: enterprise
+  tier: business-critical
